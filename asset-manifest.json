@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/nobafan-test/static/css/main.6c143d5d.css",
+    "main.js": "/nobafan-test/static/js/main.2909b2fe.js",
+    "index.html": "/nobafan-test/index.html",
+    "main.6c143d5d.css.map": "/nobafan-test/static/css/main.6c143d5d.css.map",
+    "main.2909b2fe.js.map": "/nobafan-test/static/js/main.2909b2fe.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6c143d5d.css",
+    "static/js/main.2909b2fe.js"
+  ]
+}
